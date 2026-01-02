@@ -1,0 +1,8 @@
+{
+  "name": "LancerHub - Premium Freelance Marketplace",
+  "description": "A comprehensive freelancer marketplace featuring job posting, real-time bidding, AI-powered job descriptions, milestone tracking, and a secure dashboard for clients and freelancers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
